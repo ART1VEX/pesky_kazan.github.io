@@ -1,2 +1,2 @@
-# pesky_kazan.github.io
+# pesky_kazan
 my first project on GITHUB
